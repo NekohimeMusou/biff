@@ -1,1 +1,12 @@
-{}
+{
+  "BIFF": {
+    "sheets": {
+      "character": "Character"
+    }
+  },
+  "TYPES": {
+    "Actor": {
+      "character": "Character"
+    }
+  }
+}

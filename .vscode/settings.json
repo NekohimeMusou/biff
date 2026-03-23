@@ -12,5 +12,5 @@
 
   "typescript.enablePromptUseWorkspaceTsdk": true,
   "typescript.tsdk": "node_modules/typescript/lib",
-  "cSpell.words": ["fvtt"]
+  "cSpell.words": ["charname", "flexrow", "fvtt"]
 }

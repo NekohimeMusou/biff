@@ -27,7 +27,7 @@
 
   "documentTypes": {
     "Actor": {
-      "pc": { "htmlFields": ["notes"] }
+      "character": {}
     }
   }
 }
